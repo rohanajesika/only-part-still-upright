@@ -1,0 +1,1 @@
+{"description":"One out-of-office auto-reply line: one star for availability, five for boundaries, face-down in a hammock.","license":"MIT","name":"only-part-still-upright","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
